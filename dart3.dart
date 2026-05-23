@@ -1,0 +1,22 @@
+// Static Variable Type
+void main() {
+  // Sensitive Case
+  String name = "Alice";
+  String _name = "Bob";
+  String nAme = "Charlie";
+  print(name); // Output: Alice
+  print(_name); // Output: Bob
+  print(nAme); // Output: Charlie
+
+  name = "David";
+  int age = 20;
+  double score = 85.5;
+  double height = 175, weight = 70;
+  bool isStudent = true;
+  print(name); // Output: David
+  print(age); // Output: 20
+  print(score); // Output: 85.5
+  print(height); // Output: 175.0
+  print(weight); // Output: 70.0
+  print(isStudent); // Output: true
+}
